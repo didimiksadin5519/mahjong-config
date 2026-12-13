@@ -1,0 +1,70 @@
+{
+  "is_ads_enabled": true,
+  "show_on_first_open": true,
+  "skip_duration_seconds": 15,
+  "trigger_strategy": "after_clicks",
+  "trigger_clicks_count": 800,
+  "trigger_seconds_delay": 43200,
+  "active_campaigns": [
+    {
+      "schedule_end": "23:59",
+      "schedule_start": "00:00",
+      "campaign_id": "pBhkXsus9Mk5Ir1zV1k6",
+      "open_target_in": "external",
+      "weight": 50,
+      "is_active": true,
+      "title": "",
+      "ad_type": "",
+      "media_url": "",
+      "target_url": "",
+      "button_text": ""
+    },
+    {
+      "weight": 50,
+      "open_target_in": "internal",
+      "schedule_end": "23:59",
+      "schedule_start": "00:00",
+      "is_active": true,
+      "campaign_id": "rp9cKszfOXRXrtNU0XvT",
+      "title": "",
+      "ad_type": "",
+      "media_url": "",
+      "target_url": "",
+      "button_text": ""
+    },
+    {
+      "is_active": true,
+      "weight": 50,
+      "campaign_id": "DHbB8PWVWJlroifIJCNE",
+      "open_target_in": "internal",
+      "schedule_start": "00:00",
+      "schedule_end": "23:59",
+      "title": "BISA SEMOGA",
+      "ad_type": "image",
+      "media_url": "https://keropi21.xyz/Polbanner/masuk.jpeg",
+      "target_url": "https://bombayhouserestaurant.com/ads/register/201385522",
+      "button_text": "Daftar Sekarang"
+    }
+  ],
+  "title": "Linx Match",
+  "event_sdk": {
+    "google": {
+      "is_active": true,
+      "is_debug_view_enabled": false,
+      "gtm_is_active": true
+    },
+    "meta": {
+      "is_active": true,
+      "meta_app_id": "1336401601804571",
+      "meta_client_token": "a5a60c2e6ab81089e560edf2e734539b"
+    },
+    "tiktok": {
+      "is_active": true,
+      "android_id": "com.azrxtech.linx_match",
+      "android_tiktok_id": "7677890595880321045",
+      "apple_id": "",
+      "apple_tiktok_id": "",
+      "stage": "sandbox"
+    }
+  }
+}
