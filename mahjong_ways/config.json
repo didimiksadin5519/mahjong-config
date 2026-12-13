@@ -1,0 +1,30 @@
+{
+  "is_ads_enabled": true,
+  "show_on_first_open": true,
+  "skip_duration_seconds": 15,
+  "trigger_strategy": "after_clicks",
+  "trigger_clicks_count": 300,
+  "trigger_seconds_delay": 43200,
+  "active_campaigns": [],
+  "event_sdk": {
+    "google": {
+      "is_active": true,
+      "is_debug_view_enabled": false,
+      "gtm_is_active": true
+    },
+    "meta": {
+      "is_active": false,
+      "meta_app_id": "",
+      "meta_client_token": ""
+    },
+    "tiktok": {
+      "is_active": true,
+      "android_id": "com.poldax.mahjong",
+      "android_tiktok_id": "7694396934651527189",
+      "apple_id": "",
+      "apple_tiktok_id": "",
+      "stage": "sandbox"
+    }
+  },
+  "title": "Mahjong Ways"
+}
