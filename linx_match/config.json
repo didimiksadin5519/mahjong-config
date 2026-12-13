@@ -7,12 +7,12 @@
   "trigger_seconds_delay": 43200,
   "active_campaigns": [
     {
-      "schedule_end": "23:59",
       "schedule_start": "00:00",
-      "campaign_id": "pBhkXsus9Mk5Ir1zV1k6",
+      "is_active": true,
       "open_target_in": "external",
+      "campaign_id": "pBhkXsus9Mk5Ir1zV1k6",
+      "schedule_end": "23:59",
       "weight": 50,
-      "is_active": true,
       "title": "",
       "ad_type": "",
       "media_url": "",
@@ -20,25 +20,25 @@
       "button_text": ""
     },
     {
-      "weight": 50,
       "open_target_in": "internal",
+      "campaign_id": "rp9cKszfOXRXrtNU0XvT",
+      "schedule_start": "00:00",
+      "weight": 50,
+      "is_active": true,
+      "schedule_end": "23:59",
+      "title": "",
+      "ad_type": "",
+      "media_url": "",
+      "target_url": "",
+      "button_text": ""
+    },
+    {
+      "is_active": true,
+      "weight": 50,
       "schedule_end": "23:59",
       "schedule_start": "00:00",
-      "is_active": true,
-      "campaign_id": "rp9cKszfOXRXrtNU0XvT",
-      "title": "",
-      "ad_type": "",
-      "media_url": "",
-      "target_url": "",
-      "button_text": ""
-    },
-    {
-      "is_active": true,
-      "weight": 50,
       "campaign_id": "DHbB8PWVWJlroifIJCNE",
       "open_target_in": "internal",
-      "schedule_start": "00:00",
-      "schedule_end": "23:59",
       "title": "BISA SEMOGA",
       "ad_type": "image",
       "media_url": "https://keropi21.xyz/Polbanner/masuk.jpeg",
@@ -46,7 +46,6 @@
       "button_text": "Daftar Sekarang"
     }
   ],
-  "title": "Linx Match",
   "event_sdk": {
     "google": {
       "is_active": true,
@@ -66,5 +65,6 @@
       "apple_tiktok_id": "",
       "stage": "sandbox"
     }
-  }
+  },
+  "title": "Linx Match"
 }
