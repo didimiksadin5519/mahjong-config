@@ -7,12 +7,12 @@
   "trigger_seconds_delay": 43200,
   "active_campaigns": [
     {
-      "is_active": true,
+      "open_target_in": "internal",
       "weight": 50,
       "schedule_end": "23:59",
       "schedule_start": "00:00",
+      "is_active": true,
       "campaign_id": "DHbB8PWVWJlroifIJCNE",
-      "open_target_in": "internal",
       "title": "BISA SEMOGA",
       "ad_type": "image",
       "media_url": "https://keropi21.xyz/Polbanner/masuk.jpeg",
@@ -20,6 +20,7 @@
       "button_text": "Daftar Sekarang"
     }
   ],
+  "title": "Linx Match",
   "event_sdk": {
     "google": {
       "is_active": true,
@@ -39,6 +40,5 @@
       "apple_tiktok_id": "",
       "stage": "sandbox"
     }
-  },
-  "title": "Linx Match"
+  }
 }
